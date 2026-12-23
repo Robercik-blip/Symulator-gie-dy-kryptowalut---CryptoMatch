@@ -75,4 +75,4 @@ Bez argumentu program czyta `examples/orders.csv`. Można podać własny plik:
 .\build\Release\cryptomatch.exe --help
 ```
 
-Wynik to CSV z jednym nagłówkiem i zdarzeniami `TRADE`, `ORDER` lub `CANCEL`. Każda transakcja wypisuje parę, ID maker/taker, cenę, ilość i prowizje. Po niej program podaje wypełnioną i pozostałą ilość zlecenia. Statusy obejmują `FILLED`, `RESTING`, `PARTIALLY_FILLED_RESTING`, `EXPIRED` i `PARTIALLY_FILLED_EXPIRED`.
+Wynik to CSV, z jednym nagłówkiem i zdarzeniami `TRADE`, `ORDER` lub `CANCEL`. Każda transakcja wypisuje parę, ID maker/taker, cenę, ilość i prowizje. Po niej program podaje wypełnioną i pozostałą ilość zlecenia. Statusy obejmują `FILLED`, `RESTING`, `PARTIALLY_FILLED_RESTING`, `EXPIRED` i `PARTIALLY_FILLED_EXPIRED`.
