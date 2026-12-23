@@ -1,0 +1,6 @@
+G:/Studia/C++/Projekt/build/CMakeFiles/exchange_core.dir
+G:/Studia/C++/Projekt/build/CMakeFiles/cryptomatch.dir
+G:/Studia/C++/Projekt/build/CMakeFiles/exchange_tests.dir
+G:/Studia/C++/Projekt/build/CMakeFiles/test.dir
+G:/Studia/C++/Projekt/build/CMakeFiles/edit_cache.dir
+G:/Studia/C++/Projekt/build/CMakeFiles/rebuild_cache.dir

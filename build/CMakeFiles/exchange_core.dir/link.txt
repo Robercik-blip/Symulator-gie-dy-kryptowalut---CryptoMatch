@@ -1,0 +1,2 @@
+C:\Users\rzhiv\AppData\Local\Microsoft\WinGet\Packages\BrechtSanders.WinLibs.MCF.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\mingw64\bin\ar.exe qc libexchange_core.a CMakeFiles/exchange_core.dir/src/order_book.cpp.obj
+C:\Users\rzhiv\AppData\Local\Microsoft\WinGet\Packages\BrechtSanders.WinLibs.MCF.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\mingw64\bin\ranlib.exe libexchange_core.a

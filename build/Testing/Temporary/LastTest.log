@@ -1,0 +1,19 @@
+Start testing: Dec 23 02:39 Srodkowoeuropejski czas stand.
+----------------------------------------------------------
+1/1 Testing: exchange_tests
+1/1 Test: exchange_tests
+Command: "G:/Studia/C++/Projekt/build/exchange_tests.exe"
+Directory: G:/Studia/C++/Projekt/build
+"exchange_tests" start time: Dec 23 02:39 Srodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+All exchange tests passed.
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"exchange_tests" end time: Dec 23 02:39 Srodkowoeuropejski czas stand.
+"exchange_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 23 02:39 Srodkowoeuropejski czas stand.
