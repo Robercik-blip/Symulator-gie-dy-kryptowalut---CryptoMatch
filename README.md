@@ -1,0 +1,1 @@
+# Symulator-gie-dy-kryptowalut---CryptoMatch
